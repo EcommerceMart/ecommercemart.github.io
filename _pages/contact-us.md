@@ -8,10 +8,7 @@ image: /assets/images/Contact-us-for-support-on-GitHub-and-ecommerce-development
 
 <div class="form-box">
   <div class="contact-head">
-    {% if site.contact.description %}
-    <p class="page-description">{{site.contact.description}} <a href="mailto:CodingRhodes@gmail.com">CodingRhodes@gmail.com</a>.</p>
-    
-    {% endif %}
+    <p class="page-description">Get in touch with us using the form below or email us directly at <a href="mailto:codingrhodes@gmail.com">codingrhodes@gmail.com</a>.</p>
   </div>
   <form class="form" id="contact-form" data-script-url="{{ site.contact_script_url }}" data-contact-email="{{ site.author.email | default: 'CodingRhodes@gmail.com' }}">
     <input type="hidden" name="site" value="{{ site.title }}">
