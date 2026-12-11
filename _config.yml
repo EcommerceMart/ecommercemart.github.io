@@ -18,6 +18,8 @@ sticky_sidebar        : true # true, false (default)
 locale                   : "en-US"
 rtl                      : false # true, false (default) # turns direction of the page into right to left for RTL languages
 title                    : "EcommerceMart"
+# Paste your deployed Google Apps Script Web App URL below to enable the contact form
+contact_script_url       : "https://script.google.com/macros/s/AKfycbyL-tPYNcY_h-2dnUzdGaYRQlDdnFwfBlwtTvRpJfgSgQ8GwVtNP9IHdxg2vMVBcXKh/exec"
 title_separator          : "|"
 subtitle                 : ""
 name                     : "EcommerceMart"
