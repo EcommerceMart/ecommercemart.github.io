@@ -407,7 +407,7 @@ Implementing these Shopify-specific tactics is crucial for effective **ecommerce
 *   **Optimize Liquid Code:** If you're using a custom theme or have made significant modifications, unoptimized Liquid code can slow things down.
     *   **Avoid Excessive Loops:** Reduce complex loops or nested loops.
     *   **Minimize `if` statements:** Streamline conditional logic.
-    *   **Use `{% render %}` over `{% include %}`:** The `render` tag offers better performance.
+    *   **Use `{% raw %}{% render %}{% endraw %}` over `{% raw %}{% include %}{% endraw %}`:** The `render` tag offers better performance.
 *   **Review Third-Party Embeds:** Be mindful of external services embedded in your theme, such as Instagram feeds, custom review widgets, or external payment badges. These can add significant loading time. Consider loading them after the primary content.
 *   **Lazy Load Sections:** Many modern Shopify themes offer options to lazy load entire sections of your homepage or product pages that are below the fold. Enable these features.
 

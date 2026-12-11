@@ -71,6 +71,7 @@ Rules & Guidelines:
 - Write a comprehensive article of more than 2,000 words.
 - Include a dedicated "Frequently Asked Questions (FAQs)" section at the end.
 - Format cleanly in Jekyll Markdown.
+- If showing Shopify Liquid examples like `{{% render %}}` or `{{{{ ... }}}}`, always wrap them in `{{% raw %}}...{{% endraw %}}` so Jekyll does not fail.
 - Naturally weave in the focus keyword and semantic keywords.
 - Do NOT output any front matter, YAML, or metadata blocks in your response.
 """
